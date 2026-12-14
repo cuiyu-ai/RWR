@@ -1,0 +1,8 @@
+include README.md CONTRIBUTING.md CHANGELOG.md
+recursive-include docs *.md *.svg
+recursive-include examples *.json
+recursive-include requirements *.txt
+recursive-include results *.csv *.md *.json
+recursive-include scripts *.py
+recursive-include tests *.py
+global-exclude *.py[cod]

@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "model": "vit_s4_model_01",
+  "head": {
+    "weight": "head.weight",
+    "bias": "head.bias"
+  },
+  "dataset_sha256": {
+    "CIFAR-10": [
+      "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+    ],
+    "CIFAR-10.1-v6": [
+      "2997188e5816f5bd545dc77771b6227828c28146049fcecf3fa10775474cacc6",
+      "ae40beda001693674edc94d925ee8268cfe68905f8f9aff800c8dcdfcd6c9448"
+    ]
+  },
+  "rounds": [
+    {
+      "round": 0,
+      "checkpoint": "work/theta_eval_zoo/models/model_01/epoch_100.safetensors",
+      "sha256": "55b378bdab2a8c2c254baaeae782147b696aae1d35039813db665b2126adc8af",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 8516,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 1452,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 1,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-01.safetensors",
+      "sha256": "924f857a39b4d93e7bddd88c79fc20ddeec1bff17edf1f41951a9c1fe12ab5f6",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 2753,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 462,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 2,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-02.safetensors",
+      "sha256": "b0e28eacd39d10bbaf5fba88c13064b137f9aab76e6a9d99b8e8120243b0f571",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 2143,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 349,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 3,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-03.safetensors",
+      "sha256": "795fffd1e9f82197a1e4a03ccf5e4c8e9a910cee8eff10cfded609b19f837acc",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 1528,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 272,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 4,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-04.safetensors",
+      "sha256": "53fa17a281a56019133c8433858a79f1e821abc5bc1eb47d480dd60404fb26c4",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 1032,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 200,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 5,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-05.safetensors",
+      "sha256": "b1d9e21a06a1845377b2cb9b9290e328857e3c3c35bdbfa31f1f5bfc110d79d7",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 926,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 175,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 6,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-06.safetensors",
+      "sha256": "80263451c2577f17e30501ad8447ee8b614d103977aa8b374680b0b1988cfa94",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 927,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 175,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 7,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-07.safetensors",
+      "sha256": "4bcea7f70eda3f4bae8efc3e7e8d068bfacfd113d9af195d471957122aee3355",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 1044,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 203,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 8,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-08.safetensors",
+      "sha256": "635863b3fa20ae1260f7de77cbfdbed083cd004e35746c3439f5340341f0816b",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 889,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 179,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 9,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-09.safetensors",
+      "sha256": "ab094450eaa520843609ee51d14dddbfa789099587c51e946eae3d96e2e19b2b",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 991,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 197,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 10,
+      "checkpoint": "outputs/theta-vit-s4-model-01/round-10.safetensors",
+      "sha256": "2bbc2f9448490ea4d44aedea4015644db00c6d4191a9e17acf58105bcd7f36c0",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 1000,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 200,
+          "examples": 2000
+        }
+      }
+    }
+  ]
+}

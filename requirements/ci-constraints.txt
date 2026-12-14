@@ -1,0 +1,10 @@
+mypy==1.10.0
+numpy==1.26.4
+pyarrow==17.0.0
+pytest==8.4.2
+pytest-cov==6.3.0
+ruff==0.8.4
+safetensors==0.4.5
+timm==1.0.32
+torch==2.5.1
+torchvision==0.20.1

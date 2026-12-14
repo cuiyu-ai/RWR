@@ -1,0 +1,58 @@
+[
+  {
+    "classes": [
+      2,
+      7,
+      8
+    ],
+    "strength": 4.0,
+    "gain": 2,
+    "fields": "weight",
+    "family": "class_mix"
+  },
+  {
+    "classes": [
+      0,
+      7,
+      8
+    ],
+    "strength": 4.0,
+    "gain": 2,
+    "fields": "both",
+    "family": "class_mix"
+  },
+  {
+    "classes": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "strength": 2.0,
+    "gain": 2,
+    "fields": "weight",
+    "family": "class_mix"
+  },
+  {
+    "classes": [
+      1,
+      7,
+      8
+    ],
+    "strength": 4.0,
+    "gain": 1,
+    "fields": "weight",
+    "family": "class_mix"
+  },
+  {
+    "classes": [
+      3,
+      5,
+      7
+    ],
+    "strength": 2.0,
+    "gain": 2,
+    "fields": "weight",
+    "family": "class_mix"
+  }
+]

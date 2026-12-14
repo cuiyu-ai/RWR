@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theta-rebound-editing"
+dynamic = ["version"]
+description = "Reconstruct, edit and evaluate classifier heads using measured Theta trajectories"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.24,<3",
+    "safetensors>=0.4.5,<1",
+    "torch>=2.2,<3",
+]
+keywords = ["classifier", "weight editing", "model reconstruction", "pytorch"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=1.2,<2",
+    "mypy>=1.10,<2",
+    "pytest>=8,<9",
+    "pytest-cov>=6,<7",
+    "ruff==0.8.4",
+]
+cifar = [
+    "Pillow>=10,<13",
+    "pyarrow>=15,<25",
+    "timm>=1.0,<2",
+    "torchvision>=0.17,<1",
+]
+theta = ["wsl-theta==1.0.2"]
+
+[project.scripts]
+theta-rebound = "theta_rebound.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "theta_rebound.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["theta_rebound"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+
+[tool.coverage.run]
+source = ["theta_rebound"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+precision = 1
+fail_under = 80
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+show_error_codes = true

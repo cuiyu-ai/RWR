@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "model": "resnet18",
+  "head": {
+    "weight": "fc.weight",
+    "bias": "fc.bias"
+  },
+  "dataset_sha256": {
+    "CIFAR-10": [
+      "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+    ],
+    "CIFAR-10.1-v6": [
+      "2997188e5816f5bd545dc77771b6227828c28146049fcecf3fa10775474cacc6",
+      "ae40beda001693674edc94d925ee8268cfe68905f8f9aff800c8dcdfcd6c9448"
+    ]
+  },
+  "rounds": [
+    {
+      "round": 0,
+      "checkpoint": "work/theta_resnet_eval_zoo/models/model_00/epoch_050.safetensors",
+      "sha256": "a6fe3ba68667df4de77a1ebd99a84280f31aece4d6145d23ade9fab31aff22f6",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 9237,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 1687,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 1,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass1.safetensors",
+      "sha256": "b5359641b10902b1adbf484a1df264abc32bfa6ae96f8d3fe1083988fcc9cfc4",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 8167,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 1377,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 2,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass2.safetensors",
+      "sha256": "10f3e90c6d50a5fb0efd8ec696bab9187dde796a84777f13eb39cc9e10bf2c80",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 6229,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 1013,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 3,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass3.safetensors",
+      "sha256": "0ae7464d708cf9b79d6326f9ef1ed0e029e976de5087705442175a0af8142435",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 3056,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 534,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 4,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass4.safetensors",
+      "sha256": "7dfe09bc95b159dacbb696bd7d71dbae856c0945edfdb9b1a74198df2bf03fa8",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 2543,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 454,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 5,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass5.safetensors",
+      "sha256": "6b5a418651a128ac8cab475df44aa0d158ef88ae8e2a6a6c13b7bde24b9cb032",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 982,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 227,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 6,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass6.safetensors",
+      "sha256": "815483c72cfb2d082d63f3fd65b7f5568619504fb342545984b8dcf1375fa9f4",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 662,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 155,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 7,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass7.safetensors",
+      "sha256": "e8cccbd624b14c11007bcb5306b9ec125ac7ae03b7248aa248e2e1dca282c6df",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 755,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 174,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 8,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass8.safetensors",
+      "sha256": "0461ec5cac2cd39294e9bca0f72b3dd5fad142ecc46a1309a6589585c6d0ea46",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 903,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 199,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 9,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass9.safetensors",
+      "sha256": "71d89ce66f75cdc7f266676b4324646fd470f334abe7d66bf155bc738c780353",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 994,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 221,
+          "examples": 2000
+        }
+      }
+    },
+    {
+      "round": 10,
+      "checkpoint": "outputs/theta-200m-reconstructed-resnet18-cifar10-pass10.safetensors",
+      "sha256": "6fa69b3a6ce0e01c6b2b74b2bab9b2510ec0ab31acd286745f43388db9ea6047",
+      "scores": {
+        "CIFAR-10": {
+          "correct": 952,
+          "examples": 10000
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 204,
+          "examples": 2000
+        }
+      }
+    }
+  ]
+}

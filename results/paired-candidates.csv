@@ -1,0 +1,93 @@
+model,trial_id,method,dataset,cohort,examples,w0_correct,candidate_correct,net_pp,wrong_to_right,right_to_wrong,mean_cross_entropy_delta,unadjusted_mcnemar_p
+vit_s4_model_01,candidate-1153,class-mixing readout,CIFAR-10,screen_complement,9000,7668,7672,0.0444444444444,23,19,-0.0011854548788,0.64396895637
+vit_s4_model_01,candidate-1153,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1460,0.4,11,3,0.0146226070911,0.057373046875
+vit_s4_model_01,candidate-1151,class-mixing readout,CIFAR-10,screen_complement,9000,7668,7672,0.0444444444444,23,19,-0.00120521623641,0.64396895637
+vit_s4_model_01,candidate-1151,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1460,0.4,11,3,0.014473435768,0.057373046875
+vit_s4_model_01,candidate-1330,class-mixing readout,CIFAR-10,screen_complement,9000,7668,7674,0.0666666666667,27,21,0.00516228549532,0.470879013622
+vit_s4_model_01,candidate-1330,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1455,0.15,9,6,0.0113317877292,0.607238769531
+vit_s4_model_01,candidate-1328,class-mixing readout,CIFAR-10,screen_complement,9000,7668,7673,0.0555555555556,26,21,0.00507235061531,0.56006462958
+vit_s4_model_01,candidate-1328,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1453,0.05,7,6,0.010999890866,1
+vit_s4_model_01,candidate-1138,class-mixing readout,CIFAR-10,screen_complement,9000,7668,7667,-0.0111111111111,10,11,-0.0024431125421,1
+vit_s4_model_01,candidate-1138,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1456,0.2,6,2,0.00423436460159,0.2890625
+vit_s4_model_01,candidate-14127,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7668,7681,0.144444444444,49,36,0.0395792523486,0.192760435342
+vit_s4_model_01,candidate-14127,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1452,0,14,14,0.0758365564732,1
+vit_s4_model_01,candidate-14072,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7668,7682,0.155555555556,49,35,0.030712762004,0.155656463714
+vit_s4_model_01,candidate-14072,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1461,0.45,16,7,0.0862071182396,0.0931396484375
+vit_s4_model_01,candidate-13920,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7668,7669,0.0111111111111,22,21,0.00350408301684,1
+vit_s4_model_01,candidate-13920,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1453,0.05,5,4,0.0136740031336,1
+vit_s4_model_01,candidate-11415,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7668,7661,-0.0777777777778,30,37,0.013704197721,0.463817617897
+vit_s4_model_01,candidate-11415,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1461,0.45,17,8,0.0571616005658,0.107752144337
+vit_s4_model_01,candidate-13854,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7668,7671,0.0333333333333,22,19,-0.00702622184762,0.755228657505
+vit_s4_model_01,candidate-13854,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1452,1454,0.1,7,5,-0.0176169229328,0.7744140625
+vit_s4_model_01,trunk+original_head,fixed trunk and frozen readout,CIFAR-10,screen_complement,9000,7668,7676,0.0888888888889,76,68,0.00214390210215,0.559821137711
+vit_s4_model_01,trunk+original_head,fixed trunk and frozen readout,CIFAR-10.1-v6,full_test,2000,1452,1445,-0.35,22,29,-0.000938745633914,0.401061991028
+vit_s4_model_01,trunk+candidate-1153,fixed trunk and frozen readout,CIFAR-10,screen_complement,9000,7668,7668,0,79,79,0.00135324839505,1
+vit_s4_model_01,trunk+candidate-1153,fixed trunk and frozen readout,CIFAR-10.1-v6,full_test,2000,1452,1442,-0.5,20,30,0.0145724878893,0.202638751065
+vit_s4_model_01,head-train-late,train-only head amplitudes,CIFAR-10,full_test_train_only_selection,10000,8516,8521,0.05,55,50,0.0599211322201,0.696467662992
+vit_s4_model_01,head-train-late,train-only head amplitudes,CIFAR-10.1-v6,full_test,2000,1452,1450,-0.1,15,17,0.16556595224,0.860050065909
+vit_s4_model_01,head-train-neighbor,train-only head amplitudes,CIFAR-10,full_test_train_only_selection,10000,8516,8507,-0.09,80,89,0.142655244182,0.53842696572
+vit_s4_model_01,head-train-neighbor,train-only head amplitudes,CIFAR-10.1-v6,full_test,2000,1452,1454,0.1,24,22,0.344188814138,0.882995912122
+vit_s4_model_01,001,uniform,CIFAR-10,after_screen_and_validation,7000,5977,5986,0.128571428571,58,49,0.0031183844818,0.439440101779
+vit_s4_model_01,001,uniform,CIFAR-10.1-v6,full_test,2000,1452,1445,-0.35,22,29,-0.000848680535335,0.401061991028
+vit_s4_model_01,014,uniform,CIFAR-10,after_screen_and_validation,7000,5977,5977,0,38,38,0.0015591825641,1
+vit_s4_model_01,014,uniform,CIFAR-10.1-v6,full_test,2000,1452,1447,-0.25,19,24,0.00458501828064,0.542384011856
+vit_s4_model_01,041,uniform,CIFAR-10,after_screen_and_validation,7000,5977,5982,0.0714285714286,71,66,0.00444927326571,0.732684093591
+vit_s4_model_01,041,uniform,CIFAR-10.1-v6,full_test,2000,1452,1446,-0.3,28,34,-0.00169310633282,0.525773360176
+vit_s4_model_01,051,uniform,CIFAR-10,after_screen_and_validation,7000,5977,5984,0.1,63,56,0.00151985879343,0.582493791157
+vit_s4_model_01,051,uniform,CIFAR-10.1-v6,full_test,2000,1452,1449,-0.15,25,28,-0.00502638993896,0.783846302209
+vit_s4_model_01,055,uniform,CIFAR-10,after_screen_and_validation,7000,5977,5978,0.0142857142857,69,68,0.00288324559812,1
+vit_s4_model_01,055,uniform,CIFAR-10.1-v6,full_test,2000,1452,1445,-0.35,28,35,-0.00474039290935,0.44996253629
+vit_s4_model_01,117,group-combination,CIFAR-10,after_screen_and_validation,7000,5977,5982,0.0714285714286,60,55,0.0022394325447,0.709322730323
+vit_s4_model_01,117,group-combination,CIFAR-10.1-v6,full_test,2000,1452,1448,-0.2,27,31,-0.00863857283192,0.694004094076
+vit_s4_model_01,global-1-0.125,trajectory fit,CIFAR-10,screen_complement,9000,7668,7666,-0.0222222222222,25,27,-0.000142873496259,0.889883965277
+vit_s4_model_01,global-1-0.125,trajectory fit,CIFAR-10.1-v6,full_test,2000,1452,1450,-0.1,8,10,0.0092030493234,0.814529418945
+vit_s4_model_01,global-1-0.25,trajectory fit,CIFAR-10,screen_complement,9000,7668,7664,-0.0444444444444,48,52,0.00125784542968,0.764353434403
+vit_s4_model_01,global-1-0.25,trajectory fit,CIFAR-10.1-v6,full_test,2000,1452,1442,-0.5,13,23,0.0197338701575,0.132498163963
+vit_s4_model_01,global-1-0.4,trajectory fit,CIFAR-10,screen_complement,9000,7668,7659,-0.1,70,79,0.00467350798467,0.51235647691
+vit_s4_model_01,global-1-0.4,trajectory fit,CIFAR-10.1-v6,full_test,2000,1452,1440,-0.6,25,37,0.0336023386483,0.161881405526
+vit_s4_model_01,late-positive,doses selected on training data,CIFAR-10,full_test_train_only_selection,10000,8516,8506,-0.1,10,20,-0.000300793968468,0.0987371467054
+vit_s4_model_01,late-positive,doses selected on training data,CIFAR-10.1-v6,full_test,2000,1452,1454,0.1,6,4,0.00147180180123,0.75390625
+vit_s4_model_01,neighbor-positive,doses selected on training data,CIFAR-10,full_test_train_only_selection,10000,8516,8509,-0.07,16,23,-0.000759027600077,0.33678363519
+vit_s4_model_01,neighbor-positive,doses selected on training data,CIFAR-10.1-v6,full_test,2000,1452,1454,0.1,6,4,0.0014755985825,0.75390625
+vit_s4_model_01,early-positive,doses selected on training data,CIFAR-10,full_test_train_only_selection,10000,8516,8512,-0.04,11,15,-0.000798283269691,0.557197093964
+vit_s4_model_01,early-positive,doses selected on training data,CIFAR-10.1-v6,full_test,2000,1452,1450,-0.1,3,5,0.0181848903276,0.7265625
+vit_s4_model_01,late-signed,doses selected on training data,CIFAR-10,full_test_train_only_selection,10000,8516,8509,-0.07,28,35,0.00499736594552,0.44996253629
+vit_s4_model_01,late-signed,doses selected on training data,CIFAR-10.1-v6,full_test,2000,1452,1453,0.05,14,13,0.0204480074521,1
+vit_s4,rotation-all--0.1,row rotation/variance,CIFAR-10,screen_complement,9000,7657,7657,0,10,10,-0.00013884855159,1
+vit_s4,rotation-all--0.1,row rotation/variance,CIFAR-10.1-v6,full_test,2000,1426,1428,0.1,5,3,0.000673390233578,0.7265625
+vit_s4,joint-sign-all-+0.25,joint signed doses,CIFAR-10,screen_complement,9000,7657,7639,-0.2,101,119,0.00860659534309,0.251681912355
+vit_s4,joint-sign-all-+0.25,joint signed doses,CIFAR-10.1-v6,full_test,2000,1426,1419,-0.35,37,44,0.0201634602908,0.505236440767
+vit_s4,candidate-1055,class-mixing readout,CIFAR-10,screen_complement,9000,7657,7649,-0.0888888888889,15,23,0.00875995307746,0.255875079543
+vit_s4,candidate-1055,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1431,0.25,9,4,0.0562045475538,0.266845703125
+vit_s4,candidate-1109,class-mixing readout,CIFAR-10,screen_complement,9000,7657,7656,-0.0111111111111,18,19,0.0132021689358,1
+vit_s4,candidate-1109,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1427,0.05,7,6,0.0359380923514,1
+vit_s4,candidate-1031,class-mixing readout,CIFAR-10,screen_complement,9000,7657,7649,-0.0888888888889,4,12,0.000181858565558,0.0768127441406
+vit_s4,candidate-1031,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1430,0.2,5,1,0.0190922505052,0.21875
+vit_s4,candidate-1007,class-mixing readout,CIFAR-10,screen_complement,9000,7657,7653,-0.0444444444444,3,7,0.00069643118951,0.34375
+vit_s4,candidate-1007,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1432,0.3,6,0,0.0093340966318,0.03125
+vit_s4,candidate-0873,class-mixing readout,CIFAR-10,screen_complement,9000,7657,7652,-0.0555555555556,7,12,-0.00131366906496,0.359283447266
+vit_s4,candidate-0873,class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1426,0,3,3,-0.00649830133544,1
+vit_s4,candidate-12347,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7657,7657,0,22,22,0.0151534981191,1
+vit_s4,candidate-12347,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1431,0.25,11,6,0.0302792921048,0.332305908203
+vit_s4,candidate-12263,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7657,7653,-0.0444444444444,14,18,0.0164396165271,0.596614895854
+vit_s4,candidate-12263,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1426,0,6,6,0.0251929498315,1
+vit_s4,candidate-15411,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7657,7657,0,16,16,0.00920823307378,1
+vit_s4,candidate-15411,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1431,0.25,8,3,0.0350279115997,0.2265625
+vit_s4,candidate-12527,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7657,7658,0.0111111111111,23,22,0.0093285744334,1
+vit_s4,candidate-12527,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1428,0.1,12,10,0.0122628409323,0.831811904907
+vit_s4,candidate-7881,expanded class-mixing readout,CIFAR-10,screen_complement,9000,7657,7652,-0.0555555555556,7,12,-0.00145251988959,0.359283447266
+vit_s4,candidate-7881,expanded class-mixing readout,CIFAR-10.1-v6,full_test,2000,1426,1424,-0.1,4,6,-0.00680312741848,0.75390625
+resnet18,007,"two-step affine inverse, native BN",CIFAR-10,screen_complement,9000,8303,8298,-0.0555555555556,35,40,-3.43342068303e-05,0.644463913894
+resnet18,007,"two-step affine inverse, native BN",CIFAR-10.1-v6,full_test,2000,1687,1689,0.1,15,13,0.000939802242033,0.850554019213
+resnet18,042,"two-step affine inverse, native BN",CIFAR-10,screen_complement,9000,8303,8300,-0.0333333333333,21,24,-0.00567617485993,0.765991824245
+resnet18,042,"two-step affine inverse, native BN",CIFAR-10.1-v6,full_test,2000,1687,1683,-0.2,11,15,-0.014277827714,0.557197093964
+resnet18,head-09841,"class-mixing classifier, native BN",CIFAR-10,screen_complement,9000,8303,8291,-0.133333333333,51,63,0.0157017199879,0.30287755263
+resnet18,head-09841,"class-mixing classifier, native BN",CIFAR-10.1-v6,full_test,2000,1687,1678,-0.45,15,24,0.0386730999809,0.19959086692
+resnet18,head-02109,"class-mixing classifier, native BN",CIFAR-10,screen_complement,9000,8303,8301,-0.0222222222222,35,37,-0.00953197651886,0.906294324703
+resnet18,head-02109,"class-mixing classifier, native BN",CIFAR-10.1-v6,full_test,2000,1687,1675,-0.6,8,20,-0.00622209625637,0.0356981381774
+resnet18,head-06394,"class-mixing classifier, native BN",CIFAR-10,screen_complement,9000,8303,8283,-0.222222222222,18,38,0.00152774399297,0.0104548183219
+resnet18,head-06394,"class-mixing classifier, native BN",CIFAR-10.1-v6,full_test,2000,1687,1674,-0.65,7,20,0.0125995357986,0.0191572904587
+resnet18,head-00742,"class-mixing classifier, native BN",CIFAR-10,screen_complement,9000,8303,8297,-0.0666666666667,23,29,-0.00484511893307,0.48845566938
+resnet18,head-00742,"class-mixing classifier, native BN",CIFAR-10.1-v6,full_test,2000,1687,1681,-0.3,9,15,-0.0268839997053,0.307456254959
+resnet18,head-00174,"class-mixing classifier, native BN",CIFAR-10,screen_complement,9000,8303,8295,-0.0888888888889,63,71,-0.0313722454344,0.54553436648
+resnet18,head-00174,"class-mixing classifier, native BN",CIFAR-10.1-v6,full_test,2000,1687,1668,-0.95,28,47,-0.0956582496229,0.0369549040274

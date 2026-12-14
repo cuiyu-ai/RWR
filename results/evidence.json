@@ -1,0 +1,253 @@
+{
+  "model": "ViT-S/4 seed 01",
+  "source_rounds_for_main_edit": [
+    6,
+    7
+  ],
+  "source_selection_rule": "Largest positive next-round change in full-test Top-1 from starting rounds at least 4 on each labeled curve. Earliest tie wins.",
+  "early_inverse_pilot": {
+    "dataset": "CIFAR-10",
+    "blind_w0_estimate": {
+      "examples": 1000,
+      "w1_correct": 287,
+      "early_and_late_correct": 320,
+      "early_only_correct": 324,
+      "w0_correct": 848
+    },
+    "edit_known_w0": {
+      "relative_edit_l2_pct": 2,
+      "full": {"examples": 10000, "before_correct": 8516, "after_correct": 8518},
+      "screen_complement": {"examples": 9000, "before_correct": 7668, "after_correct": 7667}
+    },
+    "subtract_late_delta": {
+      "examples": 10000,
+      "w0_correct": 8516,
+      "alpha_0_2_correct": 8520,
+      "alpha_1_correct": 8307
+    }
+  },
+  "screen": {
+    "dataset": "CIFAR-10",
+    "examples": 1000,
+    "per_class": 100,
+    "original_correct": 848,
+    "distinct_initial_hypotheses": 1340,
+    "distinct_additional_hypotheses": 17223
+  },
+  "native_rebound_pairs": [
+    {
+      "model": "vit_s4",
+      "dataset": "CIFAR-10",
+      "from_round": 6,
+      "to_round": 7,
+      "before_top1_pct": 8.84,
+      "after_top1_pct": 12.87,
+      "net_pp": 4.03
+    },
+    {
+      "model": "vit_s4",
+      "dataset": "CIFAR-10.1-v6",
+      "from_round": 6,
+      "to_round": 7,
+      "before_top1_pct": 8.0,
+      "after_top1_pct": 10.8,
+      "net_pp": 2.8
+    },
+    {
+      "model": "vit_s4_model_01",
+      "dataset": "CIFAR-10",
+      "from_round": 6,
+      "to_round": 7,
+      "before_top1_pct": 9.27,
+      "after_top1_pct": 10.44,
+      "net_pp": 1.17
+    },
+    {
+      "model": "resnet18",
+      "dataset": "CIFAR-10",
+      "from_round": 7,
+      "to_round": 8,
+      "before_top1_pct": 7.55,
+      "after_top1_pct": 9.03,
+      "net_pp": 1.48
+    },
+    {
+      "model": "resnet18",
+      "dataset": "CIFAR-10.1-v6",
+      "from_round": 7,
+      "to_round": 8,
+      "before_top1_pct": 8.7,
+      "after_top1_pct": 9.95,
+      "net_pp": 1.25
+    },
+    {
+      "model": "vit_s4_model_01",
+      "dataset": "CIFAR-10.1-v6",
+      "from_round": 6,
+      "to_round": 7,
+      "before_top1_pct": 8.75,
+      "after_top1_pct": 10.15,
+      "net_pp": 1.4
+    }
+  ],
+  "baseline": {
+    "CIFAR-10": {
+      "top1_pct": 85.16,
+      "correct": 8516,
+      "mean_cross_entropy": 0.6021140491059634
+    },
+    "CIFAR-10.1-v6": {
+      "top1_pct": 72.6,
+      "correct": 1452,
+      "mean_cross_entropy": 1.0950458208124456
+    }
+  },
+  "candidates": {
+    "14072": {
+      "selection": {
+        "family": "class_mix",
+        "group": "subset_airplane_horse_ship",
+        "fields": "both",
+        "strength": 4.0,
+        "slope_gain": 2,
+        "correct": 853,
+        "mean_cross_entropy": 0.6488099245462886
+      },
+      "scores": {
+        "CIFAR-10": {
+          "correct": 8535,
+          "top1_pct": 85.35000000000001,
+          "mean_cross_entropy": 0.6323609105718169,
+          "gain_count": 55,
+          "loss_count": 36,
+          "net_pp": 0.19,
+          "argmax_disagreements_with_cached_readout": 0
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 1461,
+          "top1_pct": 73.05,
+          "mean_cross_entropy": 1.181252938509346,
+          "gain_count": 16,
+          "loss_count": 7,
+          "net_pp": 0.45,
+          "argmax_disagreements_with_cached_readout": 0
+        }
+      },
+      "held_out_9000": {
+        "top1_pct": 85.35555555555555,
+        "correct": 7682,
+        "mean_cross_entropy": 0.6305332419227397,
+        "changed_pct": 1.3111111111111111,
+        "gain_count": 49,
+        "loss_count": 35,
+        "net_pp": 0.15555555555555556
+      },
+      "weight_edit_l2_pct_whole_model": 0.4120268011086592,
+      "weights_sha256": "d4f5c5b51dabdb2be8c9d9c94645e5b606ddc49b64f5e89c1a5569ab4f60e95c",
+      "relative_l2_for_G_W6_to_W7": 0.0,
+      "relative_l2_for_G_U_to_W0": 2.0286852030315698e-10,
+      "same_norm_neighbor_W5_W6": {
+        "screen": {
+          "top1_pct": 85.2,
+          "correct": 852,
+          "mean_cross_entropy": 0.6567306901202601,
+          "changed_pct": 1.0,
+          "gain_count": 6,
+          "loss_count": 2,
+          "net_pp": 0.4
+        },
+        "cifar10": {
+          "top1_pct": 85.23333333333333,
+          "correct": 7671,
+          "mean_cross_entropy": 0.649205841536003,
+          "changed_pct": 1.3111111111111111,
+          "gain_count": 42,
+          "loss_count": 39,
+          "net_pp": 0.03333333333333333
+        },
+        "cifar101": {
+          "top1_pct": 72.95,
+          "correct": 1459,
+          "mean_cross_entropy": 1.2094929744643468,
+          "changed_pct": 1.6500000000000001,
+          "gain_count": 12,
+          "loss_count": 5,
+          "net_pp": 0.35
+        }
+      }
+    },
+    "13854": {
+      "selection": {
+        "family": "class_mix",
+        "group": "subset_cat_dog_horse",
+        "fields": "weight",
+        "strength": 2.0,
+        "slope_gain": 2,
+        "correct": 848,
+        "mean_cross_entropy": 0.6106556777636647
+      },
+      "scores": {
+        "CIFAR-10": {
+          "correct": 8519,
+          "top1_pct": 85.19,
+          "mean_cross_entropy": 0.5945804002994979,
+          "gain_count": 24,
+          "loss_count": 21,
+          "net_pp": 0.03,
+          "argmax_disagreements_with_cached_readout": 0
+        },
+        "CIFAR-10.1-v6": {
+          "correct": 1454,
+          "top1_pct": 72.7,
+          "mean_cross_entropy": 1.0774288969169252,
+          "gain_count": 7,
+          "loss_count": 5,
+          "net_pp": 0.1,
+          "argmax_disagreements_with_cached_readout": 0
+        }
+      },
+      "held_out_9000": {
+        "top1_pct": 85.23333333333333,
+        "correct": 7671,
+        "mean_cross_entropy": 0.5927942580711401,
+        "changed_pct": 0.7000000000000001,
+        "gain_count": 22,
+        "loss_count": 19,
+        "net_pp": 0.03333333333333333
+      },
+      "weight_edit_l2_pct_whole_model": 0.12299600215089483,
+      "weights_sha256": "667c0cfc272f33e5574902b62a0ed9bd7ea8d25e849a3aaaefd07090b00f20e7",
+      "relative_l2_for_G_W6_to_W7": 0.0,
+      "relative_l2_for_G_U_to_W0": 1.0428732491613592e-10,
+      "same_norm_neighbor_W5_W6": {
+        "screen": {
+          "top1_pct": 85.0,
+          "correct": 850,
+          "mean_cross_entropy": 0.6284298507189103,
+          "changed_pct": 0.2,
+          "gain_count": 2,
+          "loss_count": 0,
+          "net_pp": 0.2
+        },
+        "cifar10": {
+          "top1_pct": 85.1888888888889,
+          "correct": 7667,
+          "mean_cross_entropy": 0.6064008539446357,
+          "changed_pct": 0.47777777777777775,
+          "gain_count": 16,
+          "loss_count": 17,
+          "net_pp": -0.011111111111111112
+        },
+        "cifar101": {
+          "top1_pct": 72.75,
+          "correct": 1455,
+          "mean_cross_entropy": 1.1243650113225714,
+          "changed_pct": 0.6,
+          "gain_count": 5,
+          "loss_count": 2,
+          "net_pp": 0.15
+        }
+      }
+    }
+  }
+}
